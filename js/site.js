@@ -2,9 +2,9 @@
   // Social links: edit these three addresses in one place and every page updates.
   // A link left empty ("") is hidden.
   const SOCIAL = {
-    linkedin: "",
-    instagram: "",
-    facebook: ""
+    linkedin: "https://www.linkedin.com/in/rolim-cbap-psm",
+    instagram: "https://www.instagram.com/therolimegs_/",
+    facebook: "https://www.facebook.com/roli.meggison"
   };
 
   for (const a of document.querySelectorAll("[data-social]")) {
