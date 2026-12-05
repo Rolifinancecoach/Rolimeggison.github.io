@@ -27,96 +27,89 @@
 <main id="main">
 
 <style>
-.hero{background:var(--oxford);color:#fff;padding:clamp(64px,9vw,120px) 0 clamp(48px,6vw,80px)}
-.hero h1{font-size:clamp(48px,9vw,104px);letter-spacing:-.035em;line-height:.98;margin-bottom:.3em}
-.hero .lede{color:#d3dbf0;font-size:clamp(20px,2.3vw,25px);max-width:34ch}
-.creds{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:28px 0 0}
-.creds li{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-size:15px;color:#fff}
+.hero{background:var(--oxford);color:#fff;padding:clamp(56px,8vw,112px) 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,88px);align-items:center}
+.hero h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.03em;line-height:1;margin-bottom:.35em}
+.hero .lede{color:#d3dbf0;font-size:clamp(19px,2.1vw,23px);max-width:38ch}
 .hero .btn:not(.solid){color:#fff}
-.flow{list-style:none;margin:clamp(56px,7vw,88px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
-.flow li{position:relative;padding:28px 24px 0 0}
-.flow li::before{content:"";position:absolute;top:8px;left:0;right:0;height:2px;background:rgba(255,255,255,.35)}
-.flow li::after{content:"";position:absolute;top:2px;left:0;width:14px;height:14px;border-radius:50%;background:var(--oxford);border:2px solid #fff}
-.flow .yr{font:600 15px "Red Hat Display",sans-serif;color:#aebbe0}
-.flow b{display:block;font:700 20px/1.25 "Red Hat Display",sans-serif;margin:4px 0 2px}
-.flow span.role{color:#d3dbf0;font-size:16px}
-.flow li.next::before{background:repeating-linear-gradient(90deg,#ff4f8f 0 8px,transparent 8px 14px)}
-.flow li.next::after{background:#ff4f8f;border-color:#ff4f8f;box-shadow:0 0 0 6px rgba(255,79,143,.25)}
-.flow li.next .yr{color:#ff8fb6}
-@media(max-width:760px){
-  .flow{grid-template-columns:minmax(0,1fr)}
-  .flow li{padding:0 0 28px 34px}
-  .flow li::before{top:8px;bottom:-8px;left:6px;right:auto;width:2px;height:auto}
-  .flow li:last-child::before{display:none}
-  .flow li.next::before{background:repeating-linear-gradient(180deg,#ff4f8f 0 8px,transparent 8px 14px)}
-}
-.teasers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,40px);margin-top:36px}
-.teasers h3{margin-bottom:.35em}
-.teasers p{color:var(--muted);margin:0}
-@media(max-width:820px){.teasers{grid-template-columns:minmax(0,1fr)}}
-.head-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.hero .portrait{justify-self:end;width:100%;background:#1c3778}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .portrait{justify-self:start;max-width:240px;order:-1}}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,72px);margin-top:28px}
+.door{display:block;padding:28px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+.door h3{display:flex;justify-content:space-between;gap:16px;margin-bottom:.35em}
+.door h3::after{content:"";flex:none;width:12px;height:12px;margin-top:6px;border-top:2px solid var(--accent);border-right:2px solid var(--accent);transform:rotate(45deg);transition:transform .2s}
+.door:hover h3{text-decoration:underline;text-underline-offset:4px}
+.door:hover h3::after{transform:translate(4px) rotate(45deg)}
+.door p{color:var(--muted);margin:0}
+@media(max-width:720px){.doors{grid-template-columns:minmax(0,1fr)}}
+.note{font:500 clamp(22px,2.6vw,30px)/1.4 "Red Hat Display",sans-serif;max-width:40ch;margin:0 0 .8em;letter-spacing:-.01em}
+.sig{color:var(--muted)}
+.follow{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:24px 0 0;padding:0}
+.follow a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:1.5px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600}
+.follow a:hover{border-color:var(--ink)}
+.empty{border:1px dashed var(--line);border-radius:8px;padding:28px;max-width:720px;background:var(--bg)}
+.empty h3{margin-bottom:.3em}
 </style>
 <section class="hero">
   <div class="wrap">
-    <h1>Roli Meggison</h1>
-    <p class="lede">Senior Business Analyst turning complex needs into systems people can rely on. Now growing toward product and strategy leadership.</p>
-    <ul class="creds" aria-label="Certifications">
-      <li>CBAP&reg;</li><li>PSM I&trade;</li><li>Prosci&reg; Certified Change Practitioner</li>
-    </ul>
-    <div class="btns">
-      <a class="btn solid" href="about.html">Read my story</a>
-      <a class="btn" href="contact.html">Get in touch</a>
+    <div>
+      <h1>Welcome, I'm Roli.</h1>
+      <p class="lede">This is where I share my journey as a business analyst in Canada: the work I love, the lessons along the way, and the communities that keep me grounded. You'll also find a little of life outside work, from travel to a good book.</p>
+      <div class="btns">
+        <a class="btn solid" href="about.html">Get to know me</a>
+        <a class="btn" href="blog/index.html">Read the blog</a>
+      </div>
     </div>
-    <ol class="flow" aria-label="Career path">
-      <li><span class="yr">2019</span><b>BusinessDay Media</b><span class="role">Project Coordinator</span></li>
-      <li><span class="yr">2022</span><b>Royal Bank of Canada</b><span class="role">Business Systems Analyst</span></li>
-      <li><span class="yr">2024</span><b>Service New Brunswick</b><span class="role">Business Analyst, Health Applications</span></li>
-      <li class="next"><span class="yr">Next</span><b>Product and strategy leadership</b><span class="role">Shaping what gets built, and why</span></li>
-    </ol>
+    <div class="portrait" role="img" aria-label="Portrait of Roli Meggison">
+      <!-- Headshot: replace the span below with <img src="images/roli-headshot.jpg" alt="Roli Meggison"> -->
+      <span class="mono" aria-hidden="true">RM</span>
+    </div>
   </div>
 </section>
 
 <section class="band">
-  <div class="wrap split">
-    <div>
-      <h2>What I bring to a team</h2>
-      <p class="muted">Over seven years in media, banking and public-sector health, I have learned that good systems start with a clear understanding of people, processes and the problem worth solving.</p>
-    </div>
-    <div class="rows">
-      <div class="row"><h3>Clear requirements</h3><p>I draw out what stakeholders really need, then document it so business and technical teams build the same thing.</p></div>
-      <div class="row"><h3>Agile delivery</h3><p>As a Professional Scrum Master, I work inside delivery teams, refine backlogs with product owners and keep work moving toward value.</p></div>
-      <div class="row"><h3>Change that lasts</h3><p>As a Prosci-certified change practitioner, I plan for the people side of change so new systems get adopted, not just launched.</p></div>
-      <div class="row"><h3>High-stakes settings</h3><p>Healthcare and banking taught me to work carefully where accuracy, privacy and regulation matter.</p></div>
+  <div class="wrap">
+    <h2>Find your way around</h2>
+    <div class="doors">
+      <a class="door" href="about.html"><h3>My professional journey</h3><p>How I went from project coordination to business analysis in banking and public-sector health, and where I'm headed next.</p></a>
+      <a class="door" href="impact.html"><h3>Social impact</h3><p>My work with IIBA New Brunswick, Moncton Cares and The Salvation Army.</p></a>
+      <a class="door" href="blog/index.html"><h3>The blog</h3><p>Notes on business analysis, digital health, leading change and building a career in Canada.</p></a>
+      <a class="door" href="about.html#interests"><h3>Life outside work</h3><p>Travel, reading and the things that keep me curious.</p></a>
     </div>
   </div>
 </section>
 
 <section class="band tint">
-  <div class="wrap">
-    <div class="head-row"><h2>Beyond the job</h2><a href="impact.html">See my community work</a></div>
-    <div class="teasers">
-      <div><h3>Growing the BA profession</h3><p>Executive Director, Professional Development, at IIBA New Brunswick.</p></div>
-      <div><h3>Supporting newcomers</h3><p>Financial education training for new immigrants with Moncton Cares.</p></div>
-      <div><h3>Giving back</h3><p>Volunteering with The Salvation Army on gift and donation collections.</p></div>
+  <div class="wrap split">
+    <div><h2>What drives me</h2></div>
+    <div>
+      <p class="note">I believe the best systems start with listening. Whether I'm working through a health application with clinicians or running a financial literacy session for newcomers, my goal is the same: make complex things clear, so people can move forward with confidence.</p>
+      <p class="sig">Roli</p>
     </div>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap split">
-    <div><h2>Blog</h2></div>
-    <div>
-      <p class="lede">Notes on business analysis, digital health, leading change and building a career in Canada.</p>
-      <p><a href="blog/index.html">Visit the blog</a></p>
+    <div><h2>Latest from the blog</h2></div>
+    <div class="empty">
+      <h3>First posts coming soon</h3>
+      <p class="muted">I'm working on my first articles. Check back soon, or follow along on social media.</p>
+      <p style="margin:0"><a href="blog/index.html">Visit the blog</a></p>
     </div>
   </div>
 </section>
 
 <section class="band deep">
   <div class="wrap">
-    <h2>Let's talk</h2>
-    <p class="lede">I'm always glad to connect with hiring managers, fellow analysts and community builders.</p>
-    <div class="btns"><a class="btn solid" href="contact.html">Contact me</a></div>
+    <h2>Let's stay connected</h2>
+    <p class="lede">Follow along, or reach out. I'm always glad to meet fellow analysts, hiring managers and community builders.</p>
+    <ul class="follow" aria-label="Social profiles">
+      <li><a class="btn solid" data-social="linkedin" href="#">LinkedIn</a></li>
+      <li><a class="btn" style="color:#fff" data-social="instagram" href="#">Instagram</a></li>
+      <li><a class="btn" style="color:#fff" data-social="facebook" href="#">Facebook</a></li>
+      <li><a class="btn" style="color:#fff" href="contact.html">Contact me</a></li>
+    </ul>
   </div>
 </section>
 
