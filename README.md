@@ -17,6 +17,6 @@ Shared styles are in `css/site.css`; the small script in `js/site.js` fills in s
 
 ## Common updates
 
-- **Social links:** edit the three addresses at the top of `js/site.js`. A link left empty is hidden everywhere.
+- **Social links:** edit the LinkedIn address at the top of `js/site.js`. A link left empty is hidden everywhere.
 - **Headshot:** add the photo as `images/roli-headshot.jpg`, then in `about.html` replace `<span class="mono" aria-hidden="true">RM</span>` with `<img src="images/roli-headshot.jpg" alt="Roli Meggison">`.
 - **New blog post:** copy `blog/post-template.html`, rename it (for example `blog/my-first-post.html`), replace the title, date and text, and remove the `noindex` line. Then add a link to it in `blog/index.html` (the comment there shows the format) and delete the "First posts coming soon" block.
