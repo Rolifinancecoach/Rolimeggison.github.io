@@ -79,7 +79,7 @@ img{max-width:100%;display:block}
 
 /* Portrait (placeholder until the headshot arrives) */
 .portrait{aspect-ratio:4/5;background:var(--oxford);border-radius:4px;display:grid;place-items:center;position:relative;overflow:hidden;max-width:420px}
-.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
 .portrait .mono{font:700 96px "Red Hat Display",sans-serif;color:#fff;letter-spacing:-.04em}
 .portrait::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--accent)}
 
